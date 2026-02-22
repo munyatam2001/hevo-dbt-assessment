@@ -1,0 +1,23 @@
+version: 2
+
+models:
+  - name: customers
+    description: "One record per customer with order history and lifetime value"
+    columns:
+      - name: customer_id
+        description: "Primary key"
+        tests:
+          - unique
+          - not_null
+      - name: first_name
+        description: "Customer first name"
+        tests:
+          - not_null
+      - name: last_name
+        description: "Customer last name"
+        tests:
+          - not_null
+      - name: number_of_orders
+        description: "Total orders placed by customer"
+      - name: customer_lifetime_value
+        description: "Sum of all payments by customer"
